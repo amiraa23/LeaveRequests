@@ -1,0 +1,6 @@
+{
+  "Name": "LeaveRequests",
+  "ProjectType": "Process",
+  "Description": "Leave Requests robot: decides each leave request on REFramework, records every result and emails one summary",
+  "MainFile": "Main.xaml"
+}
