@@ -9,7 +9,7 @@
     "EmailSubject": "Leave requests: results of this run",
     "SmtpServer": "smtp.gmail.com",
     "SmtpPort": 587,
-    "EmailCredentialAsset": "LeaveRequests_EmailCredential"
+    "EmailCredentialAsset": "Gmail_Credential"
   },
   "Constants": {
     "MaxRetryNumber": 1,
